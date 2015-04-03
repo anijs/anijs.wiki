@@ -1,7 +1,7 @@
 Sentence and Definitions
 ==========================
-
-We call "Definition" to each part of the AniJS sentece: 
+1. 1. > 
+We call "Definition" to each part of the AniJS sentence: 
 
 - Basic definitions: [If](#If), [On](#On), [Do](#Do), [To](#To)
 - And extended definitions: [Before](#Before), [After](#After), [Helper](#Helper), which allows to execute more than one action inside the same sentence.
