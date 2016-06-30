@@ -31,8 +31,8 @@ Note that the **load** or **DOMContentLoaded**, events are executed before AniJS
 Example: 
 
 ```xml
-<!-- If  scroll then animate header with bounceIn animation-->
-<header data-anijs="if: onRunFinished, on: $AniJSEventProvider, do: swing">
+<!-- If onRunFinished then animate header with swing animation-->
+<header data-anijs="if: onRunFinished, on: $AniJSNotifier, do: swing animated">
 <!-- ... -->
 </header>
 ```
