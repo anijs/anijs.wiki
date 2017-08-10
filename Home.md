@@ -20,7 +20,7 @@ _It provides an easy and quick method for prototyping and developing UI interfac
 - [[Emitting your own events is easy | emit ]]
 - [[ Browser Compatibility | Browser-Compatibility]]
 
-###Advanced AniJS
+### Advanced AniJS
 
 - [[AnimationEnd and TransitionEnd normalization]]
 - [[Registering new Helpers]]
