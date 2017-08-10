@@ -5,10 +5,10 @@ AniJS is a UI interaction Library for Web Designers in plain English.
 
 _It provides an easy and quick method for prototyping and developing UI interfaces._
 
-##Documentation Topics
+## Documentation Topics
 
 
-###Basic Topics
+### Basic Topics
 
 - [[Get started | How-use-it?]]
 - [[The AniJS Language | The-language]]
@@ -40,5 +40,5 @@ _It provides an easy and quick method for prototyping and developing UI interfac
 - [[Using AMD | Using-amd]]
 
 
-#Changelog
+# Changelog
 - [[Deprecated]]
