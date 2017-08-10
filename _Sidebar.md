@@ -1,4 +1,4 @@
-###Basic Topics
+### Basic Topics
 
 - [[Get started | How-use-it?]]
 - [[The AniJS Language | The-language]]
@@ -31,5 +31,5 @@
 - [[Using AMD | Using-amd]]
 
 
-#Changelog
+# Changelog
 - [[Deprecated]]
