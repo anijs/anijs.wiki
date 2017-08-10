@@ -13,7 +13,7 @@ Example:
 
 Every time the user clicks on the element with this sentence written, the red color will be switched in the elements with the "box" class established.
 
-###Formal language definition
+### Formal language definition
 
 ```
 data-anijs  -> Sentence 1; ... ; Sentence n
