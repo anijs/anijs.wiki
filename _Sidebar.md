@@ -11,7 +11,7 @@
 - [[ Browser Compatibility | Browser-Compatibility]]
 
 
-###Advanced AniJS
+### Advanced AniJS
 
 - [[AnimationEnd and TransitionEnd normalization]]
 - [[Registering new Helpers]]
