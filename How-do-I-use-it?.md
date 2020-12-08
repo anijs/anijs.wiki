@@ -12,7 +12,7 @@ For example in our case:
 <link rel="stylesheet" href="animate.css">
 ```
 
-#### 3. Play with data-anijs tag:
+#### 3. Play with the data-anijs attribute:
 ```html
 <p data-anijs="if: click, on:h1, do: pulse animated, to:h2"></p>
 ```
