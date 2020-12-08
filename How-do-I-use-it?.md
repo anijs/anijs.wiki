@@ -4,7 +4,7 @@
  <script src="anijs-min.js"></script>
  ```
 
-#### 2. **Include an auxiliar stylesheet with the animations that you will need:**
+#### 2. **Include an auxiliary stylesheet with the animations you need:**
 
 For example in our case:
 
