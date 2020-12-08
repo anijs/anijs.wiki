@@ -32,16 +32,16 @@ Start by defining:
 
  * Which ***Actions or Animations*** you want those elements to perform.
 
-With those elements defined, you can **write an anijs sentence?**
+With those elements defined, you can **write your anijs sentence**.
 
-You can write an anijs sentence by filling in those previously defined elements below:
+Write your anijs sentence by filling in those previously defined elements below:
 
  **If:** <u>*Event (click, scroll, mouseover, etc.)*</u>, **On:** <u>*Html element (css selector)*</u>, **Do:** <u>*Actions or Animations (rotate, scale, wobble, etc.)*</u>, **To:** <u>*Html element to modify*</u>
 
-Finally copy the sentence into the `data-anijs` attribute of an html element, as in the example below:
+Finally use your sentence into the `data-anijs` attribute of an html element, as in the example below:
 
 ```html
 <p data-anijs="if: click, on:h1, do: pulse animated, to:h2"></p>
 ```
 
-That's it! You can use anijs to do a lot of more - look around this site, and you'll find many more examples of anijs' amazing versatility - and fun!
+That's it! You can use anijs to do a lot of more - look around this site, and you'll find many examples of anijs' amazing versatility - and fun!
