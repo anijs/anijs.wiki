@@ -13,7 +13,6 @@
 
 ### Advanced AniJS
 
-- [[AnimationEnd and TransitionEnd normalization]]
 - [[Registering new Helpers]]
 - [[Animation Context Instance | Animation Context Object]]
 - [[Writing before and after functions]]
@@ -33,3 +32,4 @@
 
 # Changelog
 - [[Deprecated]]
+  - [[AnimationEnd and TransitionEnd normalization]]
