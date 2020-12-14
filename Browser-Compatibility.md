@@ -18,6 +18,7 @@ AniJS was tested on numerous browsers and devices. Here's the rundown on what's 
 | Android 2, 4 (Phone)  | :white_check_mark: | :white_check_mark: | :white_check_mark: |:white_check_mark:|
 | Android 2, 4 (Tablet) | :white_check_mark: | :white_check_mark: | :white_check_mark: |:white_check_mark:|
 
+<!-- 
 **Safari:** https://saucelabs.com/scout/live/e8320dcc8c244d5888c81edb3a8ee080
 
 **IE11:**
@@ -37,3 +38,5 @@ https://saucelabs.com/scout/live/df5093adfa78416c8a8c700a3c7ba2ef
 
 **Android 2, 4 (Phone)**
 https://saucelabs.com/scout/live/59b5dcc77b3b40a48ded7a343d1ee4ae
+
+--!>
