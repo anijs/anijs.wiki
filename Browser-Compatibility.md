@@ -1,4 +1,4 @@
-AniJS was tested on numerous browsers and devices. Here's the rundown on what's tested, and what to do if something misbehaves.
+AniJS was tested on numerous browsers and devices - see list below:
 
 [logo]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 2"
 
