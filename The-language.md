@@ -47,7 +47,7 @@ Only the 'if' and 'do' clauses are required: all other clauses are optional. We 
 <!-- this input field wobbles once it receives the focus -->
 <input id="name" type="text" data-anijs="if: focus, do: wobble">
 
-<!-- when this div is clicked, it 'vertically flips' elements with the class '.container-box'
+<!-- when this div is clicked, it 'vertically flips' elements with the class '.container-box' -->
 <div class="demo-square demo1" data-anijs="if: click, do: flipInY, to: .container-box">...</div>
 
 <!-- Advanced Example: when this header is clicked, do bounceIn animation, then execute 'afterFunction' -->
