@@ -1,1 +1,1 @@
-Love all kut kind
+Love all 👯 
